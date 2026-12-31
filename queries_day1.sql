@@ -1,0 +1,11 @@
+SELECT * FROM samplesales;
+SELECT * FROM samplesales LIMIT 10;
+SELECT * FROM samplesales WHERE c5>3000 AND c2>30;
+SELECT * FROM samplesales WHERE c21='USA' OR c21 ='FRANCE';
+SELECT * FROM samplesales WHERE NOT c7='Shipped';
+SELECT * FROM samplesales WHERE c14 LIKE 'A%';
+SELECT * FROM samplesales WHERE c21 IN ('USA','France','Germany');
+SELECT * FROM samplesales WHERE c5 BETWEEN 1000 AND 5000;
+SELECT * FROM samplesales WHERE c19 IS NULL; 
+SELECT * FROM samplesales WHERE (c21='USA' AND c5>3000) OR c21='FRANCE';
+SELECT * FROM samplesales where c21 NOT IN ('USA','France') AND c5 BETWEEN 2000 AND 6000;
